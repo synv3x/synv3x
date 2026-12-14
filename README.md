@@ -1,96 +1,57 @@
-# Hi, I'm Synvex ✌🏻
-## I'm a Computer Engineering student specializing in cybersecurity. I'm passionate about offensive security, network analysis, and low-level programming. I love breaking systems, understanding how they work, and documenting my findings. This GitHub is where I share my security research, labs, and projects as I build toward a career in red team operations.
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm synv3x</h1>
 
----
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## 🌐 Connect With Me
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.com/users/synv3x) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:samar32005singh@gmail.com)
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=synv3x"><img src="https://www.gitskins.com/api/section/stats?username=synv3x&theme=github-dark&mode=dark" alt="synv3x's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=synv3x&theme=nightowl&hide_border=true&cache_seconds=86400" alt="synv3x's GitHub Streak" width="49%" />
+</p>
 
-### Note - Discord Links often doesn't work with clicks so my username is synv3x - Just send a request there🙌🏻
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=synv3x&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/highlights?username=synv3x&theme=github-dark&mode=dark" alt="synv3x's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=synv3x&theme=github-dark&mode=dark" alt="synv3x's Activity Graph" />
+</p>
 
----
+## 🛠️ Languages & Tools
 
-# 💻 Tech Stack
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-## Languages
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-## Cloud & Infrastructure
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-## Database & Backend
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-## Security & Pentesting
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=synv3x&theme=github-dark&mode=dark&style=snake" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=synv3x&theme=github-dark&mode=dark&style=snake" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=synv3x&theme=github-dark&mode=dark&style=snake" />
+</picture>
 
-![Metasploit](https://img.shields.io/badge/Metasploit-%23E34234.svg?style=for-the-badge&logo=metasploit&logoColor=white) ![Metasploitable](https://img.shields.io/badge/Metasploitable-%23FF6B35.svg?style=for-the-badge&logo=metasploitable&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-%231679A7.svg?style=for-the-badge&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-%234B9FD8.svg?style=for-the-badge&logo=nmap&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-%23557C94.svg?style=for-the-badge&logo=kalilinux&logoColor=white) ![Ghidra](https://img.shields.io/badge/Ghidra-%23FF6B35.svg?style=for-the-badge&logo=ghidra&logoColor=white) ![Hashcat](https://img.shields.io/badge/Hashcat-%23000000.svg?style=for-the-badge&logo=hashcat&logoColor=white) ![John the Ripper](https://img.shields.io/badge/John%20the%20Ripper-%23FF6B35.svg?style=for-the-badge&logo=johntheripper&logoColor=white) ![Empire3](https://img.shields.io/badge/Empire3-%23000000.svg?style=for-the-badge&logo=empire&logoColor=white) ![Wazuh](https://img.shields.io/badge/Wazuh-%23005EB8.svg?style=for-the-badge&logo=wazuh&logoColor=white) ![Security Onion](https://img.shields.io/badge/Security%20Onion-%23FF6B35.svg?style=for-the-badge&logo=securityonion&logoColor=white)
+<div align="center">
+  <!---->
+</div>
 
-## Operating Systems
-
-![Fedora](https://img.shields.io/badge/Fedora-%234294E6.svg?style=for-the-badge&logo=fedora&logoColor=white) ![Kali](https://img.shields.io/badge/Kali%20Linux-%23557C94.svg?style=for-the-badge&logo=kalilinux&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white) ![Parrot OS](https://img.shields.io/badge/Parrot%20OS-%238B11D1.svg?style=for-the-badge&logo=parrotos&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-%230078D4.svg?style=for-the-badge&logo=windows&logoColor=white)
-
-## Networking & Systems
-
-![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Active Directory](https://img.shields.io/badge/Active%20Directory-%230078D4.svg?style=for-the-badge&logo=microsoft&logoColor=white) ![BIND](https://img.shields.io/badge/BIND-%23000000.svg?style=for-the-badge&logo=bind&logoColor=white) ![DHCP](https://img.shields.io/badge/DHCP-%23FF6B35.svg?style=for-the-badge&logo=dhcp&logoColor=white) ![NFS](https://img.shields.io/badge/NFS-%23FF6B35.svg?style=for-the-badge&logo=nfs&logoColor=white) ![Samba](https://img.shields.io/badge/Samba-%23FF6B35.svg?style=for-the-badge&logo=samba&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![Pi-Hole](https://img.shields.io/badge/pihole-%2396060C.svg?style=for-the-badge&logo=pi-hole&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-
-## Virtualization & Emulation
-
-![VirtualBox](https://img.shields.io/badge/VirtualBox-%23183A61.svg?style=for-the-badge&logo=virtualbox&logoColor=white) ![VMware](https://img.shields.io/badge/VMware-%23607078.svg?style=for-the-badge&logo=vmware&logoColor=white) ![QEMU](https://img.shields.io/badge/QEMU-%23FF6B6B.svg?style=for-the-badge&logo=qemu&logoColor=white) ![KVM](https://img.shields.io/badge/KVM-%23FF6B6B.svg?style=for-the-badge&logo=kvm&logoColor=white) ![ZeroTier](https://img.shields.io/badge/ZeroTier-%23000000.svg?style=for-the-badge&logo=zerotier&logoColor=white)
-
-## Tools & Utilities
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-%23F37726.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-
----
-
-# 🔧 Projects
-
-## SnekMap
-
-Network vulnerability scanner with CPE-based NVD CVE lookups and multi-threaded reconnaissance. Generates reports in JSON, CSV, and HTML formats. Tested against Metasploitable 2 with validated CVE results.
-
-**Repository:** [github.com/synv3x/snekmap](https://github.com/synv3x/snekmap)
-
-## Cowrie SSH Honeypot
-
-Active SSH honeypot deployment on Raspberry Pi 4 logging brute-force attacks and attacker behavior. Fedora attack machine with Hydra-based testing and documented findings.
-
-**Repository:** [github.com/synv3x/cowrie-honeypot](https://github.com/synv3x/cowrie-honeypot)
-
-## Cisco Networking & Active Directory Lab
-
-Configured enterprise networking infrastructure including subnetting, DNS, DHCP, TCP/IP, VLANs, and routing. Managed Active Directory users, groups, and system administration at scale.
-
-## ESP32 Wireless Text Transmission
-
-Programmed ESP32 microcontroller for wireless communication without the use of any Internet or Signals, solely based on MAC addreeses for offline communication using ESP-NOW protocol. Built real-time data transmission system between wireless devices.
-
-## Hardware–Software Interfacing Project
-
-Designed breadboard circuits controlled via Visual Studio using GPIO communication. Demonstrated real-time hardware-software interaction.
-
-## Linux Server Configuration (Fedora + SELinux)
-
-Set up hardened Fedora Linux server with SELinux enforcement. Configured firewall rules, DHCP services, and system hardening for secure administration.
-
-## Raspberry Pi Automation & Python Scripting
-
-Built GPIO LED circuits automated with Python scripts. Used Jupyter Notebook for testing and hosted local web server on Raspberry Pi.
-
----
-
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.shion.dev/api?username=synv3x&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=synv3x&theme=midnight-purple&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=synv3x&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
----
-
-## ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center"><sub>synv3x · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=synv3x">GitSkins</a></sub></p>
